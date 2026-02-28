@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Research Homepage</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Inter',sans-serif;
+  scroll-behavior:smooth;
+}
+
+body{
+  background:linear-gradient(135deg,#0b1e6b,#142c8e,#f4c542);
+  background-size:400% 400%;
+  animation:gradientMove 12s ease infinite;
+  color:white;
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+}
+
+@keyframes gradientMove{
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+
+header{
+  text-align:center;
+  padding:60px 20px;
+  background:rgba(0,0,80,0.6);
+  backdrop-filter:blur(12px);
+  box-shadow:0 10px 30px rgba(0,0,0,0.5);
+}
+
+header img{
+  width:180px;
+  margin-bottom:20px;
+}
+
+header h1{
+  font-size:2.8rem;
+  font-weight:800;
+  color:#f4c542;
+  margin-bottom:10px;
+}
+
+header p{
+  font-size:1.1rem;
+  opacity:0.9;
+}
+
+.container{
+  max-width:1100px;
+  margin:60px auto;
+  padding:20px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:30px;
+}
+
+.card{
+  background:rgba(255,255,255,0.08);
+  padding:40px 20px;
+  border-radius:20px;
+  text-align:center;
+  backdrop-filter:blur(20px);
+  box-shadow:0 10px 40px rgba(0,0,0,0.5);
+  transition:all 0.4s ease;
+}
+
+.card:hover{
+  transform:translateY(-10px) scale(1.03);
+  box-shadow:0 15px 50px rgba(0,0,0,0.7);
+}
+
+.card h2{
+  color:#f4c542;
+  margin-bottom:15px;
+}
+
+.card a{
+  display:inline-block;
+  margin-top:15px;
+  padding:10px 25px;
+  background:#f4c542;
+  color:#0b1e6b;
+  border-radius:25px;
+  text-decoration:none;
+  font-weight:600;
+  transition:0.3s ease;
+}
+
+.card a:hover{
+  background:white;
+  color:#0b1e6b;
+}
+
+footer{
+  text-align:center;
+  padding:25px;
+  margin-top:auto;
+  background:#0b1e6b;
+  color:#f4c542;
+}
+
+@media(max-width:768px){
+  header h1{font-size:2rem}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <!-- Replace logo.png with your actual logo file name -->
+  <img src="logo.png" alt="School Logo">
+  <h1>Computer Hardware Installation and Configuration</h1>
+  <p>Research Study for Grade 12 Entrepreneurs</p>
+  <p>Computer System Servicing | PETA</p>
+</header>
+
+<div class="container">
+  <div class="card">
+    <h2>Chapter 1</h2>
+    <p>Introduction</p>
+    <a href="chapter1.html">Open</a>
+  </div>
+
+  <div class="card">
+    <h2>Chapter 2</h2>
+    <p>Review of Related Literature</p>
+    <a href="chapter2.html">Open</a>
+  </div>
+
+  <div class="card">
+    <h2>Chapter 3</h2>
+    <p>Methodology</p>
+    <a href="chapter3.html">Open</a>
+  </div>
+
+  <div class="card">
+    <h2>Chapter 4</h2>
+    <p>Results and Discussion</p>
+    <a href="chapter4.html">Open</a>
+  </div>
+
+  <div class="card">
+    <h2>Chapter 5</h2>
+    <p>Conclusion and Recommendations</p>
+    <a href="chapter5.html">Open</a>
+  </div>
+</div>
+
+<footer>
+  © 2026 Computer System Servicing | PETA
+</footer>
+
+</body>
+</html>
